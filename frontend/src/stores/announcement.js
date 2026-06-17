@@ -38,7 +38,7 @@ export const useAnnouncementStore = defineStore('announcement', () => {
     }
 
     if (endDate) {
-      filtered = filtered.filter(a => a.publishTime < endDate)
+      filtered = filtered.filter(a => a.publishTime <= endDate)
     }
 
     filtered.sort((a, b) => {
