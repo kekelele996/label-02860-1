@@ -279,7 +279,7 @@ async function handleSaveProfile() {
 
   const result = userStore.updateProfile({
     nickname: profileForm.nickname,
-    email: userStore.currentUser?.email || '',
+    email: profileForm.email,
     phone: profileForm.phone
   })
 
