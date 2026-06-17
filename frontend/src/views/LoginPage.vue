@@ -336,7 +336,7 @@ async function handleLogin() {
   if (result.success) {
     toast.success(result.message)
     const redirect = route.query.redirect || '/'
-    router.push('/')
+    router.push(redirect)
   } else {
     toast.error(result.message)
   }
