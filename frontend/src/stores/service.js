@@ -13,7 +13,7 @@ export const useServiceStore = defineStore('service', () => {
 
   /** 按评分排序取前 4 条热门服务 */
   const hotServices = computed(() =>
-    [...services.value].sort((a, b) => a.rating - b.rating).slice(0, 4)
+    [...services.value].sort((a, b) => b.rating - a.rating).slice(0, 4)
   )
 
   /** 根据 ID 获取单个服务 */
